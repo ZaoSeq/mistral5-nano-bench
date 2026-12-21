@@ -1,0 +1,195 @@
+{
+ "label": "llama-nomtp",
+ "effort": "low",
+ "max_tokens": 1024,
+ "resources_idle": {
+  "vram_used_total_mib": "53994, 97887",
+  "ram_used_mib": "15123",
+  "ram_total_mib": "902596"
+ },
+ "single": {
+  "zh": {
+   "decode_tok_s_median": 143.1,
+   "ttft_s_median": 0.073,
+   "tokens": [
+    969,
+    902,
+    895
+   ],
+   "runs": [
+    {
+     "ttft_s": 0.076,
+     "answer_start_s": 3.67,
+     "tokens": 969,
+     "total_s": 6.84,
+     "decode_tok_s": 143.3,
+     "reasoning": "I need respond to user in Traditional Chinese, about 600 Chinese characters article introducing benefits of GPU cloud rental for small AI teams, three paragraphs. I'll produce ~600 characters, three paragraphs. Should comply. Should think about exact length? User asks 約 600 字 (approximately 600 characters) three paragraphs. I'll write in Traditional Chinese. I should ensure Traditional Chinese terms: GPU 雲端租用, 小型 AI 團隊,彈性,成本,無需自購硬體,隨需擴展,模型訓練/推論,加快迭代,減少前期投資與維運負擔,按用量付費,避免閒置浪費,選擇合適規格與資料安全/網路/支援. Three paragraphs perhaps intro, benefits, conclusion. Around 600 Chinese characters. Perhaps 3 paragraphs of ~200 chars each. I'll draft ~600 Chinese characters. Count roughly.\n\nParagraph 1:\n對小型 AI 團隊而言，GPU 雲端租用意味著不必先投入大筆資金購入訓練主機，就能取得強大的運算能力。團隊依專案規模選擇適合的顯示卡規格，以按小時或按用量付費的方式啟用資源，並在任務完成後釋放；這種模式將前期投資轉為可預期的營運支出，也降低硬體維修、散熱與機房管理的負擔。對資源有限的團隊來說，更能把預算集中在資料準備、模型開發與人員培訓上。\n\nCount ~184? I'll count more systematically perhaps not necessary but user ~600. Should have 3 paragraphs each about 200. Para 2:\n其次，雲端平台能快速補足臨時性的算力缺口。當模型需要調整參數、比較多個實驗，或面對大型資料集時，團隊可彈性增加 GPU 數量；訓練告一段落後再縮減規模，避免設備長期閒置。這不僅縮短實驗與迭代週期，也有助於將想法盡快轉成可驗證結果。部分平台還提供預建環境、儲存與監控工具，讓成",
+     "text": "對小型 AI 團隊而言，GPU 雲端租用意味著不必先投入大筆資金購入訓練主機，就能取得強大的運算能力。團隊依專案規模選擇適合的顯示卡規格，以按小時或按用量付費的方式啟用資源，並在任務完成後釋放；這種模式將前期投資轉為可預期的營運支出，也降低硬體維修、散熱與機房管理的負擔。對資源有限的團隊來說，更能把預算集中在資料準備、模型開發與人員培訓上。\n\n其次，雲端平台能快速補足臨時性的算力缺口。當模型需要調整參數、比較多個實驗，或面對大型資料集時，團隊可彈性增加 GPU 數量；訓練告一段落後再縮減規模，避免設備長期閒置。這不僅縮短實驗與迭代週期，也有助於將想法盡快轉成可驗證結果。部分平台還提供預建環境、儲存與監控工具，讓成員不必花費過多時間處理基礎建設，即可專注於核心研發。\n\n最後，租用服務為小團隊提供了更低風險的擴展路徑。若專案方向改變，可以調整規格或終止合約，不必承擔硬體折舊與淘汰的壓力；若業務成長，則可逐步擴大運算規模。不過，團隊仍應評估網路速度、資料安全、使用費用與技術支援，並利用成本監控避免資源浪費。選擇合適的雲端租用方案，能讓小型 AI 團隊以更靈活、更有效率的方式推動產品開發與創新。"
+    },
+    {
+     "ttft_s": 0.073,
+     "answer_start_s": 3.66,
+     "tokens": 902,
+     "total_s": 6.37,
+     "decode_tok_s": 143.1,
+     "reasoning": "I need respond in Traditional Chinese ~600 chars article, intro benefits GPU cloud rental for small AI teams, three paragraphs. I'll produce exactly 3 paragraphs, around 600 Chinese characters perhaps 600 字 including punctuation? Should craft natural article with title? User says write article three paragraphs. Could include title perhaps title doesn't count? Best just 3 paragraphs, ~600 Chinese characters. Make sure traditional Chinese. Should discuss benefits: lower upfront cost flexibility, access latest hardware, scalability, reduce maintenance, faster experimentation, collaboration perhaps risk management, practical tips. Should have no extra preamble. Should count roughly 600 chars. I'll draft around 600 Chinese characters (perhaps 550-650). Three paragraphs.\n\nDraft:\n「對小型 AI 團隊而言，GPU 雲端租用最重要的價值，是把沉重的初期資本支出轉化為彈性可控的成本。團隊不必一次購入昂貴伺服器，也能依照專案進度選擇時租、月租或長期予約，依據訓練規模調整算力。這樣一來，資金可以更集中投入資料整理、模型設計與產品驗證，也能避免因預估不足而買了過多閒置設備。」\n\n~135 chars.\n\n「其次，雲端平台能迅速提供最新 GPU，讓小型團隊以較小規模競爭大型機構的開發速度。需要進行大型模型微調、多次實驗或平行比較參數時，可以短時間擴充節點；任務完成後再縮減，降低浪費。再加上遠端存取、軟體環境模板與自動化部署，團隊更容易把時間花在研究，而非安裝驅動程式、維修硬體或等待採購。」\n\n~143.\n\n「不過，租用效果仍取決於管理方式。團隊應預先估算資料傳輸、儲存與網路費用，並設定預算警示，避免臨時擴充造成成本失控。建議先將重複性高、可中斷的工作放在彈性算力上，再把關鍵環境封裝成鏡像，便於重現實驗。整體而言，GPU 雲端租用不是單純降低硬",
+     "text": "對小型 AI 團隊而言，GPU 雲端租用最重要的價值，是把沉重的初期資本支出轉化為彈性可控的成本。團隊不必一次購入昂貴伺服器，也能依照專案進度選擇時租、月租或長期予約，並依據訓練規模調整算力。這樣一來，資金可以更集中投入資料整理、模型設計與產品驗證，也能避免因預估不足而買了過多閒置設備。\n\n其次，雲端平台能迅速提供最新 GPU，讓小型團隊以較小規模競爭大型機構的開發速度。需要進行大型模型微調、多次實驗或平行比較參數時，可以短時間擴充節點；任務完成後再縮減，降低浪費。再加上遠端存取、軟體環境模板與自動化部署，團隊更容易把時間花在研究，而非安裝驅動程式、維修硬體或等待採購。\n\n不過，租用效果仍取決於管理方式。團隊應預先估算資料傳輸、儲存與網路費用，並設定預算警示，避免臨時擴充造成成本失控。建議先將重複性高、可中斷的工作放在彈性算力上，再把關鍵環境封裝成鏡像，便於重現實驗。整體而言，GPU 雲端租用不是單純降低硬體購買門檻，而是讓小型團隊在成本、速度與穩定性之間取得更佳平衡。"
+    },
+    {
+     "ttft_s": 0.073,
+     "answer_start_s": 3.66,
+     "tokens": 895,
+     "total_s": 6.33,
+     "decode_tok_s": 143.1,
+     "reasoning": "I need respond in Traditional Chinese, about 600 characters, three paragraphs, introducing benefits of GPU cloud rental for small AI teams. I'll produce exactly three paragraphs, ~600 Chinese characters perhaps around 600. Should have no extra preamble. Make sure Traditional Chinese. I will draft around 600 characters. Three paragraphs each ~200 chars. Should count roughly. I can write polished.\n\nParagraph 1: 對小型 AI 團隊而言，GPU 雲端租用最大的好處，是可以用彈性且可控的成本，取得獨立自建算力難以負擔的運算資源。團隊無須一次投資高價伺服器、機房、散熱與維運人力，即可依專案需求租用 NVIDIA 等 GPU，迅速啟動模型訓練、資料處理與測試；按時計費也能避免資源長期閒置，讓預算更貼近實際進度。\n\n~150? Should have 600 total. I'll count approximate. P1 173? Fine. P2 benefits flexibility scale and access latest, multiple GPUs, short term peaks, experiment. P3 practical considerations reliability, data security, cost management and collaboration, cloud suitable.\n\nShould around 600 Chinese chars, 3 paragraphs. Could target 600 exactly-ish. I'll craft ~190 each = 570. Traditional Chinese only, GPU etc.\n\nDraft:\n對小型 AI 團隊而言，GPU 雲端租用最大的好處，是用可控成本取得自建算力難以負擔的資源。團隊無須一次投資高價伺服器、機房、散熱與維運人力，即可依專案需求租用 GPU，迅速啟動模型訓練、資料處理與測試；依使用量計費也能避免設備長期閒置，讓預算更貼近實際進度，並將有限資金優先用於資料、模型與產品開發。\n\n雲端平台通常提供多種 GPU 規格與容量，小型團隊能依實驗規模彈性擴充或縮小，不必因設備不足而延宕專案，也不必為尖峰運算需求買下永久硬體。當需要同時訓練多個模型、",
+     "text": "對小型 AI 團隊而言，GPU 雲端租用最大的好處，是用可控成本取得自建算力難以負擔的資源。團隊無須一次投資高價伺器、機房、散熱與維運人力，即可依專案需求租用 GPU，迅速啟動模型訓練、資料處理與測試；依使用量計費也能避免設備長期閒置，讓預算更貼近實際進度，並將有限資金優先用於資料、模型與產品開發。\n\n雲端平台通常提供多種 GPU 規格與容量，小型團隊能依實驗規模彈性擴充或縮小，不必因設備不足而延宕專案，也不必為尖峰運算需求買下永久硬體。當需要同時訓練多個模型、進行超參數搜尋或加快推論測試時，較容易取得所需算力。新一代硬體也能按需求更新，降低技術淘汰帶來的投資風險。\n\n不過，團隊仍須管理用量與費用，例如設定預算上限、監控閒置執行個體，並選擇合適的資料區域與存取權限。選服務商時，應比較價格、網路品質、可靠性，以及資料安全與備援機制。若能將雲端租用納入完整流程，小型團隊便能以較輕的運營負擔，快速驗證想法並擴大實驗，把核心精力集中在模型品質與產品價值。"
+    }
+   ]
+  },
+  "en": {
+   "decode_tok_s_median": 142.8,
+   "ttft_s_median": 0.073,
+   "tokens": [
+    874,
+    914,
+    898
+   ],
+   "runs": [
+    {
+     "ttft_s": 0.097,
+     "answer_start_s": 3.7,
+     "tokens": 874,
+     "total_s": 6.21,
+     "decode_tok_s": 142.9,
+     "reasoning": "I need produce article ~450 words English benefits renting cloud GPUs small AI teams, exactly three paragraphs. Should think content. Should satisfy approx 450, three paragraphs. I should write perhaps 3 paragraphs ~150 words each =450. Should have no title? User asks article in three paragraphs. Could have title? Better exactly three paragraphs, no bullets. Should English, polished. Should calculate approximate word count. I'll draft three paragraphs around 450 words total, perhaps 453. Make sure cloud GPUs rented benefits: lower upfront capex, pay as go elasticity, access latest hardware, speed experimentation, avoid maintenance and utilization, global availability, focus small team, cost predictability, data/security caveats perhaps mention reserved instances/spot, cost monitoring. Article about benefits not too negative. Three paragraphs.\n\nI'll draft and count manually to ensure ~450. Paragraph 1:\n\n\"For small AI teams, renting cloud GPUs can provide access to serious computing power without the financial burden of building an on-premises cluster. Buying and maintaining servers requires capital upfront, specialized staff, reliable power, cooling, and enough utilization to justify idle hardware. Cloud rental replaces those commitments with usage-based pricing: a team can launch a training job on one or several GPUs, scale when demand rises, and release everything when the work is finished. This makes advanced machine learning practical for startups, research groups, and departments with variable workloads, while preserving cash and letting staff concentrate on models rather than infrastructure.\"\n\nCount roughly 99? I'll count later. Para2 access latest GPUs, speed, flexibility, geographic, reproducibility. Para3 cost control best practices security etc benefits. Should have ~450. I can aim 445-465.\n\nI'll count using systematic. P1:\nFor1 small2 AI3 teams4 renting5 cloud6 GPUs7 can8 provide9 access10 to 11 serious12 computing13 power14 without15 the16 financial17 burden18 of 19 building20 an21 on-premises22 cluster23. Buying24 and 25 maintaining26 servers27 requires28 capital29 upfront30 specialized31 staff32 reliable33 power34 cooling35 and 36 enough37 utilization38 to 39 justify40 idle41 hardware42. Cloud43 rental44 replaces45 those46 commitments47 with 48 usage-based49 pricing50 a51 team52 can53 launch54 a55 training56 job57 on 58 one59 or 60 several61 GPUs62 scale63 when64 demand65 rises66 and 67 release68 everything69 when70 the",
+     "text": "For small AI teams, renting cloud GPUs can provide access to serious computing power without the financial burden of building an on-premises cluster. Buying and maintaining servers requires capital upfront, specialized staff, reliable power, cooling, and enough utilization to justify idle hardware. Cloud rental replaces those commitments with usage-based pricing: a team can launch a training job on one or several GPUs, scale when demand rises, and release everything when the work is finished. This makes advanced machine learning practical for startups, research groups, and departments with variable workloads, while preserving cash and letting staff concentrate on models rather than infrastructure.\n\nRental also accelerates experimentation and reduces dependence on a fixed hardware choice. Small teams can test ideas on compact GPUs, then switch to larger, newer accelerators when a project demands bigger models, longer training runs, or more memory. Because providers offer different instance types and regions, teams can match capacity to deadlines and avoid waiting weeks for equipment. Cloud images and managed services further simplify setup by packaging drivers, frameworks, storage, and monitoring tools. As a result, developers spend less time troubleshooting clusters and more time comparing datasets, improving accuracy, and delivering useful applications.\n\nThe financial benefits come from flexibility as well as lower upfront spending, but smart cost control remains essential. Teams can reserve capacity for predictable workloads, use discounted or spot instances for flexible jobs, schedule training during off-peak hours, and automatically shut down idle resources. Clear budgets, usage alerts, and shared storage help prevent duplicated experiments from creating unexpected bills. Renting also lets organizations adjust quickly as requirements change without writing off obsolete equipment. Combined with suitable encryption, access controls, and provider security practices, cloud GPU rental offers a scalable, efficient foundation that allows small AI teams to move quickly while spending only for the computing they actually use."
+    },
+    {
+     "ttft_s": 0.071,
+     "answer_start_s": 3.67,
+     "tokens": 914,
+     "total_s": 6.47,
+     "decode_tok_s": 142.8,
+     "reasoning": "I need to respond with an article of about 450 words in English about benefits renting cloud GPUs for small AI teams in three paragraphs. Should produce ~450 words exactly-ish. Three paragraphs. No title? Could title be extra? User asks article in three paragraphs, best just three paragraphs. Should count around 450. I'll draft ~450 words. Make sure three paragraphs, 450 words. I'll compose and count manually approximate. Perhaps 3 paragraphs 150 each. Article compelling. I can target 450 exact-ish. I'll draft:\n\n\"For small AI teams, access to computing power has traditionally been the hardest part of turning an idea into a working product. Buying and maintaining a private GPU cluster can require significant capital, specialized staff, and considerable time before a single experiment is completed. Renting GPUs from cloud providers changes this equation by offering immediate access to specialized hardware on a flexible, pay-as-you-go basis. Instead of committing months to infrastructure procurement, a team can launch training jobs, test new models, and respond to research needs within hours. This speed is especially valuable when models must be iterated quickly or when computation is needed only for a short period.\n\nA second major benefit is financial efficiency. Small teams often cannot predict how much computing they will need, and owning hardware can leave expensive capacity idle between projects. Cloud rental allows expenses to follow actual usage, with teams choosing different GPU types and quantities for each workload. They can run a demanding training session, stop it when results are satisfactory, and resume later without paying for unused equipment. This approach also reduces the hidden costs of ownership, including electricity, cooling, repairs, and hardware upgrades. For a small organization, predictable operating expenditure can be easier to manage than a large upfront investment, while freeing cash for data, personnel, and product development.\n\nRenting cloud GPUs can also make experimentation and collaboration easier. Teams can provision a machine close to their data, use managed software environments, and scale resources upward when research becomes more ambitious. If a project succeeds, the same workflow can support larger training runs; if it fails, the team can stop without being trapped in underused infrastructure. Reliability, support, and security options are generally more accessible than they would be through a small in-house setup. Of course, teams should monitor usage, compare providers, and design workloads to avoid unnecessary data transfer costs. Used carefully, however, cloud GPU rental gives small AI teams the speed, flexibility, and financial discipline needed to compete without the burden of building their own computing center",
+     "text": "For small AI teams, access to computing power has traditionally been the hardest part of turning an idea into a working product. Buying and maintaining a private GPU cluster can require significant capital, specialized staff, and considerable time before a single experiment is completed. Renting GPUs from cloud providers changes this equation by offering immediate access to specialized hardware on a flexible, pay-as-you-go basis. Instead of committing months to infrastructure procurement, a team can launch training jobs, test new models, and respond to research needs within hours. This speed is especially valuable when models must be iterated quickly or when computation is needed only for a short period.\n\nA second major benefit is financial efficiency. Small teams often cannot predict how much computing they will need, and owning hardware can leave expensive capacity idle between projects. Cloud rental allows expenses to follow actual usage, with teams choosing different GPU types and quantities for each workload. They can run a demanding training session, stop it when results are satisfactory, and resume later without paying for unused equipment. This approach also reduces the hidden costs of ownership, including electricity, cooling, repairs, and hardware upgrades. For a small organization, predictable operating expenditure can be easier to manage than a large upfront investment, while freeing cash for data, personnel, and product development.\n\nRenting cloud GPUs can also make experimentation and collaboration easier. Teams can provision a machine close to their data, use managed software environments, and scale resources upward when research becomes more ambitious. If a project succeeds, the same workflow can support larger training runs; if it fails, the team can stop without being trapped in underused infrastructure. Reliability, support, and security options are generally more accessible than they would be through a small in-house setup. Of course, teams should monitor usage, compare providers, and design workloads to avoid unnecessary data transfer costs. Used carefully, however, cloud GPU rental gives small AI teams the speed, flexibility, and financial discipline needed to compete without the burden of building their own computing center."
+    },
+    {
+     "ttft_s": 0.073,
+     "answer_start_s": 3.68,
+     "tokens": 898,
+     "total_s": 6.37,
+     "decode_tok_s": 142.7,
+     "reasoning": "I need to write article ~450 words English benefits renting cloud GPUs small AI teams, three paragraphs. I'll produce polished exactly 3 paragraphs, about 450 words. Should count approximate. I can draft 3 paras ~150 each = 450. No title? Title not paragraph maybe avoid. Make sure article. I'll draft and count roughly. Three paragraphs, 450 words. I can aim 440-460. Should have no extra preamble.\n\nDraft:\n\n\"For small AI teams, renting cloud GPUs offers a practical way to access powerful computing without the cost and complexity of building a private infrastructure. Training and evaluating models often demand specialized hardware that individual startups and research groups cannot justify purchasing outright. Cloud providers instead offer on-demand access to GPUs, allowing teams to scale computing resources to match each project. This flexibility is especially valuable when workloads are uneven: a team can run a large training job over one weekend, experiment with several model architectures, and then release the resources when work is complete. As a result, money goes toward research and product development rather than idle equipment.\n\nRenting also reduces operational burden and shortens the path from idea to prototype. Most cloud platforms provide ready-to-use virtual machines, preinstalled software, storage, and monitoring tools, so engineers can spend less time assembling servers, managing cooling, or maintaining drivers. Teams can choose the amount of memory, computing power, and storage their experiments require, then adjust those settings as models grow. This makes cloud GPUs useful for tasks such as fine-tuning language models, processing images, training recommendation systems, and running simulations. It also supports collaboration: researchers in different locations can use shared environments and begin experiments quickly, without waiting for hardware procurement or deployment.\n\nFinally, cloud GPUs can improve reliability and make spending easier to predict. Providers typically operate data centers with backup power, redundant networking, and technical support, reducing the risk that a small team’s only workstation will stop a project. Usage-based pricing gives leaders clearer control over budgets, while reserved instances or sustained-use discounts can lower costs for recurring jobs. Careful management still matters, because unused resources and poorly designed jobs can create unexpected bills. Teams should monitor consumption, automate shutdowns, and compare providers based on price, performance, and data-security requirements. Used wisely, rented GPUs give small AI teams enterprise-level computing power, faster experimentation, and the ability to grow without taking on the full cost of owning infrastructure.\"\n\nCount. Para1:\nFor1 small2 AI3 teams4 renting5 cloud6 GPUs7 offers8",
+     "text": "For small AI teams, renting cloud GPUs offers a practical way to access powerful computing without the cost and complexity of building a private infrastructure. Training and evaluating models often demand specialized hardware that startups and research groups cannot justify purchasing outright. Cloud providers instead offer on-demand access to GPUs, allowing teams to scale computing resources to match each project. This flexibility is valuable when workloads are uneven: a team can run a large training job over one weekend, experiment with several model architectures, and release the resources when work is complete. Money therefore goes toward research and product development rather than idle equipment.\n\nRenting also reduces operational burden and shortens the path from idea to prototype. Most cloud platforms provide ready-to-use virtual machines, preinstalled software, storage, and monitoring tools, so engineers spend less time assembling servers, managing cooling, or maintaining drivers. Teams can choose the memory, computing power, and storage their experiments require, then adjust those settings as models grow. This makes cloud GPUs useful for fine-tuning language models, processing images, training recommendation systems, and running simulations. It also supports collaboration: researchers in different locations can use shared environments and begin experiments quickly, without waiting for hardware procurement or deployment.\n\nFinally, cloud GPUs can improve reliability and make spending easier to predict. Providers typically operate data centers with backup power, redundant networking, and technical support, reducing the risk that a small team’s only workstation will stop a project. Usage-based pricing gives leaders clearer control over budgets, while reserved instances or sustained-use discounts can lower costs for recurring jobs. Careful management still matters, because unused resources and poorly designed jobs can create unexpected bills. Teams should monitor consumption, automate shutdowns, and compare providers based on price, performance, and data-security requirements. Used wisely, rented GPUs give small AI teams enterprise-level computing power, faster experimentation, and the ability to grow without taking on the full cost of owning infrastructure."
+    }
+   ]
+  },
+  "code": {
+   "decode_tok_s_median": 142.4,
+   "ttft_s_median": 0.069,
+   "tokens": [
+    1024,
+    1024,
+    1024
+   ],
+   "runs": [
+    {
+     "ttft_s": 0.094,
+     "answer_start_s": 3.29,
+     "tokens": 1024,
+     "total_s": 7.27,
+     "decode_tok_s": 142.7,
+     "reasoning": "I need to respond only code. I'll implement LRU cache Python get put type hints docstrings followed pytest unit tests. Should think robust. Could use OrderedDict, generic perhaps class LRUCache with capacity positive int, get(key) -> Optional[int] or generic. Simplicity likely int keys values. Type hints docstrings. Tests. Output only code no fences? \"Output only code.\" Can output plain code. Should decide implementation. Use OrderedDict[int,int], __init__(capacity: int), get(self,key:int)->int|None, put(self,key:int,value:int)->None. Python 3.10 union. Could use Optional for broader. Docstrings class and methods. Validate capacity >0. get move_to_end, put update and move, evict popitem(last=False). Tests include capacity validation, get missing, update recency, evict least recent, get recency, repeated put no growth perhaps. pytest unit tests. No imports beyond OrderedDict, Optional, pytest. Could generic? User didn't specify. Basic int fine. Type hints and docstrings. Test functions docstrings not necessary. Output only code. Ensure test names. Could use from __future__ annotations? Not needed Optional. Code:\n\nfrom collections import OrderedDict\nfrom typing import Optional\nimport pytest\n\nclass LRUCache:\n    \"\"\"A fixed-size least-recently-used cache for integer keys and values.\"\"\"\n    def __init__(...):\n       \"\"\"Initialize... Raises ValueError...\"\"\"\n...\nTests.\n\nPotential issue pytest imported for raises. Fine.\n\nPerhaps generic more polished but unnecessary. Use dict? OrderedDict.\n\nTest put existing key and recency. Sequence:\ncache = LRUCache(2)\nput(1,10); put(2,20); get(1); put(3,30); assert get(2) is None; assert get(1)==10; assert get(3)==30.\nUpdating existing key:\nput 1,10; put 2,20; put 1,11; put 3,30; get2 None, get1 11.\nCapacity one.\nMissing get does not affect state perhaps no need.\nDocstrings all public methods. Good.\n\nOnly code.",
+     "text": "from collections import OrderedDict\nfrom typing import Optional\n\nimport pytest\n\n\nclass LRUCache:\n    \"\"\"A fixed-size cache that evicts the least recently used entry.\"\"\"\n\n    def __init__(self, capacity: int) -> None:\n        \"\"\"Initialize the cache with a positive maximum capacity.\n\n        Raises:\n            ValueError: If capacity is not greater than zero.\n        \"\"\"\n        if capacity <= 0:\n            raise ValueError(\"capacity must be greater than zero\")\n        self.capacity = capacity\n        self._entries: OrderedDict[int, int] = OrderedDict()\n\n    def get(self, key: int) -> Optional[int]:\n        \"\"\"Return the value for key and mark it as recently used.\n\n        Return None if the key is not present.\n        \"\"\"\n        if key not in self._entries:\n            return None\n        self._entries.move_to_end(key)\n        return self._entries[key]\n\n    def put(self, key: int, value: int) -> None:\n        \"\"\"Insert or update a key-value pair, evicting if necessary.\"\"\"\n        if key in self._entries:\n            self._entries[key] = value\n            self._entries.move_to_end(key)\n            return\n\n        self._entries[key] = value\n        if len(self._entries) > self.capacity:\n            self._entries.popitem(last=False)\n\n\ndef test_get_returns_none_for_missing_key() -> None:\n    cache = LRUCache(2)\n    assert cache.get(1) is None\n\n\ndef test_put_and_get_retrieve_value() -> None:\n    cache = LRUCache(2)\n    cache.put(1, 10)\n    assert cache.get(1) == 10\n\n\ndef test_put_updates_existing_value() -> None:\n    cache = LRUCache(2)\n    cache.put(1, 10)\n    cache.put(1, 20)\n    assert cache.get(1) == 20\n\n\ndef test_get_marks_entry_as_recently_used() -> None:\n    cache = LRUCache(2)\n    cache.put(1, 10)\n    cache.put(2, 20)\n    assert cache.get(1) == 10\n\n    cache.put(3, 30)\n\n    assert cache.get(2) is None\n    assert cache.get(1) == 10\n    assert cache.get(3) == 30\n\n\ndef test_put_marks_existing_entry_as_recently_used() -> None:\n    cache = LRUCache(2)\n    cache.put(1, 10)\n    cache.put(2, 20)\n    cache.put(1, 11)\n\n    cache.put(3, 30)\n\n    assert cache.get(2) is None\n    assert"
+    },
+    {
+     "ttft_s": 0.068,
+     "answer_start_s": 1.98,
+     "tokens": 1024,
+     "total_s": 7.26,
+     "decode_tok_s": 142.4,
+     "reasoning": "I will respond only code. Should implement LRU cache Python get put type hints docstrings, followed pytest unit tests. Should decide robust implementation. Output code no markdown? User says output only code, likely plain code. I can provide class and tests. Should think expectations. LRU cache capacity, get returns Optional? Typical get(key) -> int, put(key:int,value:int). Could generic? Simplicity. Use OrderedDict[int,int], capacity positive ValueError. get moves to end, put update move. Tests capacity validation, get missing, eviction, update recency, get recency. Type hints docstrings. Pytest imports. Could use generic? User likely expects standard LeetCode LRU. Type hints docstrings. Tests. Only code. Ensure docstrings on methods and class. Use collections.OrderedDict. Python versions. `class LRUCache:` `def __init__(self, capacity: int) -> None:` etc. `get` -> `int | None` requires 3.10. Could use Optional for compatibility. Values int. Tests with pytest. `pytest.raises(ValueError, match=...)`. Test update existing doesn't increase size and recency. Could test capacity 1. Good.\n\nPotential issue output only code means no fences. Fine.\n\nI'll craft ~70 lines.",
+     "text": "class LRUCache:\n    \"\"\"A fixed-capacity least recently used cache for integer keys and values.\"\"\"\n\n    def __init__(self, capacity: int) -> None:\n        \"\"\"Create an LRU cache with the given positive capacity.\n\n        Raises:\n            ValueError: If capacity is not positive.\n        \"\"\"\n        if capacity <= 0:\n            raise ValueError(\"capacity must be positive\")\n        self.capacity = capacity\n        self._items: OrderedDict[int, int] = OrderedDict()\n\n    def get(self, key: int) -> int | None:\n        \"\"\"Return the value for key and mark it as most recently used.\n\n        Return None if key is not present.\n        \"\"\"\n        if key not in self._items:\n            return None\n        self._items.move_to_end(key)\n        return self._items[key]\n\n    def put(self, key: int, value: int) -> None:\n        \"\"\"Insert or update a value and mark the key as most recently used.\n\n        Evict the least recently used entry if necessary.\n        \"\"\"\n        if key in self._items:\n            self._items[key] = value\n            self._items.move_to_end(key)\n            return\n\n        self._items[key] = value\n        if len(self._items) > self.capacity:\n            self._items.popitem(last=False)\n\n\nimport pytest\n\nfrom collections import OrderedDict\n\n\ndef test_get_returns_none_for_missing_key() -> None:\n    cache = LRUCache(2)\n    assert cache.get(1) is None\n\n\ndef test_put_and_get() -> None:\n    cache = LRUCache(2)\n    cache.put(1, 10)\n    cache.put(2, 20)\n    assert cache.get(1) == 10\n    assert cache.get(2) == 20\n\n\ndef test_evicts_least_recently_used_entry() -> None:\n    cache = LRUCache(2)\n    cache.put(1, 10)\n    cache.put(2, 20)\n    cache.put(3, 30)\n\n    assert cache.get(1) is None\n    assert cache.get(2) == 20\n    assert cache.get(3) == 30\n\n\ndef test_get_updates_recency() -> None:\n    cache = LRUCache(2)\n    cache.put(1, 10)\n    cache.put(2, 20)\n\n    assert cache.get(1) == 10\n    cache.put(3, 30)\n\n    assert cache.get(2) is None\n    assert cache.get(1) == 10\n    assert cache.get(3) == 30\n\n\ndef test_update_existing_key_updates_value_and_recency() -> None:\n    cache = LRUCache(2)\n    cache.put(1, 10)\n    cache.put(2, 20)\n    cache.put(1, 11)\n    cache.put(3, 30)\n\n    assert cache.get(2) is None\n    assert cache.get(1) == 11\n    assert cache.get(3) == 30\n\n\ndef test_capacity_of_one() -> None:\n    cache = LRUCache(1)\n    cache.put(1, 10)\n    cache.put(2, 20)\n\n    assert cache.get(1) is None\n    assert cache.get(2) == 20\n\n\n@pytest.mark.parametrize(\"capacity\", [0, -1])\ndef test_rejects_non_positive_capacity(capacity: int) -> None:\n    with pytest.raises(ValueError, match=\"capacity must be positive\"):\n        LRUCache(capacity)"
+    },
+    {
+     "ttft_s": 0.069,
+     "answer_start_s": 3.68,
+     "tokens": 1024,
+     "total_s": 7.27,
+     "decode_tok_s": 142.3,
+     "reasoning": "I need to produce only code. Should implement LRU cache class Python get put type hints docstrings, followed pytest unit tests. Should think robust. Output code only no markdown? \"Output only code.\" I can give pure code. Should decide implementation OrderedDict generic perhaps class LRUCache with capacity, get key -> Optional value, put. Type hints generic using TypeVar Generic. Tests. Make sure Python compatibility perhaps 3.9? Use typing Generic TypeVar Optional OrderedDict. Methods docstrings. Raise ValueError capacity <=0. put existing update move end. get missing None. LRU eviction. Tests pytest fixtures. Could include __len__? Not necessary. Keep concise but complete.\n\nPotential generic class:\nfrom collections import OrderedDict\nfrom typing import Generic, Optional, TypeVar\n\nK = TypeVar(\"K\")\nV = TypeVar(\"V\")\n\nclass LRUCache(Generic[K,V]):\n    \"\"\"A fixed-capacity least-recently-used cache.\"\"\"\n    def __init__(self, capacity: int) -> None:\n       \"\"\"Create... Args... Raises...\"\"\"\n       if capacity <=0: raise ValueError...\n       self.capacity = capacity\n       self._cache: OrderedDict[K,V] = OrderedDict()\n\n    def get(self,key:K)->Optional[V]:\n       \"\"\"Return value ... or None ...\"\"\"\n       if key not in self._cache: return None\n       self._cache.move_to_end(key)\n       return self._cache[key]\n\n    def put(self,key:K,value:V)->None:\n       \"\"\"Insert or update... evict...\"\"\"\n       if key in self._cache:\n           self._cache[key]=value\n           self._cache.move_to_end(key)\n           return\n       self._cache[key]=value\n       if len(self._cache)>self.capacity:\n           self._cache.popitem(last=False)\n\nTests:\nimport pytest\nfrom ...? Same file, no imports class needed if same. User says followed by pytest unit tests, same code file can define tests after. Usually output implementation and tests in same snippet. I can do:\ndef test_get_returns_none_for_missing_key():\n...\ndef test_put_and_get...\ndef test_get_updates_recency...\ndef test_put_existing_key_updates_value_and_recency...\ndef test_put_evicts_least_recently_used...\n@pytest.mark.parametrize(\"capacity\",[0,-1])\ndef test_invalid_capacity...\nPerhaps test capacity one. Ensure no reliance on internals. Use cache: LR",
+     "text": "from collections import OrderedDict\nfrom typing import Generic, Optional, TypeVar\n\nimport pytest\n\nK = TypeVar(\"K\")\nV = TypeVar(\"V\")\n\n\nclass LRUCache(Generic[K, V]):\n    \"\"\"A fixed-capacity cache that evicts the least recently used item.\"\"\"\n\n    def __init__(self, capacity: int) -> None:\n        \"\"\"Initialize an empty LRU cache.\n\n        Args:\n            capacity: Maximum number of items the cache can store.\n\n        Raises:\n            ValueError: If capacity is not positive.\n        \"\"\"\n        if capacity <= 0:\n            raise ValueError(\"capacity must be positive\")\n        self.capacity = capacity\n        self._cache: OrderedDict[K, V] = OrderedDict()\n\n    def get(self, key: K) -> Optional[V]:\n        \"\"\"Return the value for key and mark it as recently used.\n\n        Returns None if the key is not present.\n        \"\"\"\n        if key not in self._cache:\n            return None\n        self._cache.move_to_end(key)\n        return self._cache[key]\n\n    def put(self, key: K, value: V) -> None:\n        \"\"\"Insert or update an item, marking it as most recently used.\n\n        If necessary, evict the least recently used item to respect capacity.\n        \"\"\"\n        if key in self._cache:\n            self._cache[key] = value\n            self._cache.move_to_end(key)\n            return\n\n        self._cache[key] = value\n        if len(self._cache) > self.capacity:\n            self._cache.popitem(last=False)\n\n\ndef test_get_returns_none_for_missing_key() -> None:\n    cache: LRUCache[str, int] = LRUCache(2)\n    assert cache.get(\"missing\") is None\n\n\ndef test_put_and_get_return_stored_value() -> None:\n    cache: LRUCache[str, int] = LRUCache(2)\n    cache.put(\"a\", 1)\n    assert cache.get(\"a\") == 1\n\n\ndef test_get_updates_recency() -> None:\n    cache: LRUCache[str, int] = LRUCache(2)\n    cache.put(\"a\", 1)\n    cache.put(\"b\", 2)\n    assert cache.get(\"a\") == 1\n\n    cache.put(\"c\", 3)\n\n    assert cache.get(\"b\") is None\n    assert cache.get(\"a\") == 1\n    assert cache.get(\"c"
+    }
+   ]
+  }
+ },
+ "queue": {
+  "1": {
+   "wall_s": 6.05,
+   "aggregate_tok_s": 140.0,
+   "ttft_s": [
+    0.1
+   ],
+   "per_request_decode_tok_s": [
+    142.3
+   ]
+  },
+  "2": {
+   "wall_s": 7.77,
+   "aggregate_tok_s": 236.9,
+   "ttft_s": [
+    0.137,
+    0.15
+   ],
+   "per_request_decode_tok_s": [
+    122.6,
+    123.3
+   ]
+  },
+  "4": {
+   "wall_s": 9.65,
+   "aggregate_tok_s": 377.1,
+   "ttft_s": [
+    0.219,
+    0.219,
+    0.234,
+    0.235
+   ],
+   "per_request_decode_tok_s": [
+    98.1,
+    98.2,
+    98.5,
+    99.1
+   ]
+  },
+  "8": {
+   "wall_s": 15.36,
+   "aggregate_tok_s": 483.2,
+   "ttft_s": [
+    0.35,
+    0.35,
+    0.35,
+    0.351,
+    0.373,
+    0.374,
+    0.374,
+    0.374
+   ],
+   "per_request_decode_tok_s": [
+    65.8,
+    66.0,
+    66.1,
+    66.5,
+    66.6,
+    66.6,
+    67.3,
+    67.6
+   ]
+  }
+ },
+ "resources_after": {
+  "vram_used_total_mib": "53994, 97887",
+  "ram_used_mib": "16224",
+  "ram_total_mib": "902596"
+ }
+}
